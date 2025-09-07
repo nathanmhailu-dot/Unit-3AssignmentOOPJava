@@ -28,7 +28,7 @@ public class PrintRectDriver {
 
   }
   
-  public class PrintRectangle {
+  public static class PrintRectangle {
     public void draw(){
       System.out.println("Stub: draw() method was called.");
     }
